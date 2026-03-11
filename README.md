@@ -48,6 +48,17 @@ GTC 2026 showcases every layer:
 - [Venues & Locations](venues.md)
 - [Session Index](INDEX.md)
 
+## Session Catalog
+
+- [**Full Session Catalog**](sessions-catalog.md) — All 659 sessions
+- [Talks](sessions/talks.md) — 330 talks
+- [Panels](sessions/panels.md) — 46 panels
+- [Training Labs](sessions/training-labs.md) — 66 hands-on labs
+- [Workshops](sessions/workshops.md) — 9 full-day workshops
+- [Fireside Chats](sessions/fireside-chats.md) — 9 fireside chats
+- [All Speakers](speakers.md) — 967 speakers
+- [Raw Data (JSON)](sessions.json)
+
 ## Registration
 
 **Discount Code:** `GTC26-20` for 20% off
