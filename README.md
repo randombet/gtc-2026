@@ -57,7 +57,26 @@ GTC 2026 showcases every layer:
 - [Workshops](sessions/workshops.md) — 9 full-day workshops
 - [Fireside Chats](sessions/fireside-chats.md) — 9 fireside chats
 - [All Speakers](speakers.md) — 967 speakers
-- [Raw Data (JSON)](sessions.json)
+
+## Sessions by Topic
+
+| Topic | Sessions | Description |
+|---|---|---|
+| [AI Agents](topics/ai-agents.md) | 214 | Agentic AI, multi-agent, autonomous systems |
+| [Inference](topics/inference.md) | 259 | TensorRT, Triton, model serving, optimization |
+| [Enterprise](topics/enterprise.md) | 241 | RAG, retrieval, knowledge, document AI |
+| [Training](topics/training.md) | 216 | NeMo, fine-tuning, distributed training |
+| [Automotive](topics/automotive.md) | 135 | DRIVE, ADAS, self-driving vehicles |
+| [Robotics](topics/robotics.md) | 119 | Isaac, humanoid, manipulation, physical AI |
+| [LLM](topics/llm.md) | 103 | Large language models, transformers |
+| [Computer Vision](topics/computer-vision.md) | 94 | Image, video, perception, object detection |
+| [Healthcare](topics/healthcare.md) | 59 | Medical AI, drug discovery, genomics |
+| [Voice AI](topics/voice-ai.md) | 23 | Speech, audio, conversational AI |
+
+## Raw Data
+
+- [sessions.json](sessions.json) — Basic session data
+- [sessions-full.json](sessions-full.json) — Complete data with descriptions
 
 ## Registration
 
