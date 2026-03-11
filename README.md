@@ -1,0 +1,69 @@
+# NVIDIA GTC 2026 — San Jose
+
+**The world's premier AI and accelerated computing conference**
+
+## Quick Facts
+
+| | |
+|---|---|
+| **Dates** | March 15–19, 2026 |
+| **Location** | Downtown San Jose, CA (10 venues) |
+| **Keynote** | Monday, March 16 @ 11am–1pm PT at SAP Center |
+| **Attendees** | 30,000+ from 190+ countries |
+| **Sessions** | 1,000+ |
+| **Workshops** | 9 full-day (Sunday, March 15) |
+| **Training Labs** | 60+ hands-on labs |
+| **Startups** | 240+ NVIDIA Inception startups |
+
+## Theme: "AI is Essential Infrastructure"
+
+> "AI is no longer a single breakthrough or application — it is essential infrastructure. Every company will use it. Every nation will build it."
+> — Jensen Huang
+
+### The Five-Layer AI Stack
+
+GTC 2026 showcases every layer:
+1. **Energy** — Powering AI at scale
+2. **Chips** — Accelerated compute hardware
+3. **Infrastructure** — AI factories and data centers
+4. **Models** — Open models, foundation models, agentic AI
+5. **Applications** — Robotics, digital twins, enterprise AI
+
+## Key Topics
+
+- [Agentic AI and Reasoning AI](sessions/agentic-ai.md)
+- [AI Factories and Scaling Infrastructure](sessions/ai-factories.md)
+- [AI for Science](sessions/ai-science.md)
+- [CUDA, Libraries, and Developer Tools](sessions/cuda-devtools.md)
+- [High-Performance Inference and Training](sessions/inference-training.md)
+- [Open Models](sessions/open-models.md)
+- [Physical AI and Robotics](sessions/robotics.md)
+- [Quantum Computing and HPC](sessions/quantum-hpc.md)
+
+## Quick Links
+
+- [Schedule & Calendar](schedule.md)
+- [Keynotes & Speakers](keynotes.md)
+- [Pricing & Passes](pricing.md)
+- [Venues & Locations](venues.md)
+- [Session Index](INDEX.md)
+
+## Registration
+
+**Discount Code:** `GTC26-20` for 20% off
+
+| Pass Type | Price | Status |
+|---|---|---|
+| 4-Day Conference | $2,525 | **SOLD OUT** |
+| 1-Day Conference | $1,260 | Available |
+| 4-Day Exhibits Only | $930 | Available |
+| Thursday Exhibits | $110 | Available |
+| Virtual Only | FREE | Open |
+| Training Labs Add-on | $500 | With 4-day pass |
+| Full-Day Workshop | $495 | Sunday only |
+
+[Register Now](https://www.nvidia.com/gtc/pricing/)
+
+---
+
+*Last updated: 2026-03-11*

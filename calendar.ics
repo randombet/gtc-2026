@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GTC 2026//NVIDIA//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NVIDIA GTC 2026
+
+BEGIN:VEVENT
+UID:gtc2026-workshops@nvidia.com
+DTSTART:20260315T090000
+DTEND:20260315T170000
+DTSTAMP:20260311T000000Z
+SUMMARY:GTC 2026 - Full-Day Workshops
+DESCRIPTION:Nine full-day hands-on workshops. Topics include Generative AI, Accelerated Computing, Physical AI, and more. Separate $495 pass required.
+LOCATION:Downtown San Jose, CA (Various Venues)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:gtc2026-keynote@nvidia.com
+DTSTART:20260316T180000Z
+DTEND:20260316T200000Z
+DTSTAMP:20260311T000000Z
+SUMMARY:Jensen Huang Keynote - GTC 2026
+DESCRIPTION:NVIDIA CEO Jensen Huang delivers the main GTC 2026 keynote. New chip announcements expected. Livestream available at nvidia.com (no registration required).
+LOCATION:SAP Center, 525 W Santa Clara St, San Jose, CA 95113
+URL:https://www.nvidia.com/gtc/keynote/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:gtc2026-investor-qa@nvidia.com
+DTSTART:20260317T160000Z
+DTEND:20260317T170000Z
+DTSTAMP:20260311T000000Z
+SUMMARY:GTC 2026 - Investor Q&A
+DESCRIPTION:Financial analyst and investor Q&A session with NVIDIA leadership.
+LOCATION:San Jose, CA (TBA)
+END:VEVENT
+
+BEGIN:VEVENT
+UID:gtc2026-open-models@nvidia.com
+DTSTART:20260318T193000Z
+DTEND:20260318T210000Z
+DTSTAMP:20260311T000000Z
+SUMMARY:Open Models Panel - Moderated by Jensen Huang
+DESCRIPTION:Panel discussion on open frontier models with leaders from Ai2, Cursor, Langchain, Mistral, Thinking Machines Lab, and others. One of the most important shifts in AI.
+LOCATION:Civic Center, 200 E Santa Clara St, San Jose, CA 95113
+END:VEVENT
+
+BEGIN:VEVENT
+UID:gtc2026-conference-start@nvidia.com
+DTSTART:20260316T080000
+DTEND:20260316T180000
+DTSTAMP:20260311T000000Z
+SUMMARY:GTC 2026 - Conference Day 1
+DESCRIPTION:Main conference begins. Sessions, Training Labs, Exhibits, and Networking.
+LOCATION:Downtown San Jose, CA
+URL:https://www.nvidia.com/gtc/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:gtc2026-conference-day2@nvidia.com
+DTSTART:20260317T080000
+DTEND:20260317T180000
+DTSTAMP:20260311T000000Z
+SUMMARY:GTC 2026 - Conference Day 2
+DESCRIPTION:Sessions, Training Labs, Exhibits, Connect With the Experts, Startup Demos.
+LOCATION:Downtown San Jose, CA
+URL:https://www.nvidia.com/gtc/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:gtc2026-conference-day3@nvidia.com
+DTSTART:20260318T080000
+DTEND:20260318T180000
+DTSTAMP:20260311T000000Z
+SUMMARY:GTC 2026 - Conference Day 3
+DESCRIPTION:Sessions, Training Labs, Exhibits. Open Models Panel at 12:30pm at Civic Center.
+LOCATION:Downtown San Jose, CA
+URL:https://www.nvidia.com/gtc/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:gtc2026-conference-day4@nvidia.com
+DTSTART:20260319T080000
+DTEND:20260319T180000
+DTSTAMP:20260311T000000Z
+SUMMARY:GTC 2026 - Conference Day 4 (Final)
+DESCRIPTION:Final day of sessions, Training Labs, and Exhibits.
+LOCATION:Downtown San Jose, CA
+URL:https://www.nvidia.com/gtc/
+END:VEVENT
+
+END:VCALENDAR
